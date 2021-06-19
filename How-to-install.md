@@ -1,6 +1,6 @@
 This is easy, allmost everything is made for you, remember that you need allready OpenVZ 7 or if you dont have migrate your CentOS7 installation to OpenVZ 7.
 
-You can find the migration tool in this repository named centos2openvz.sh
+You can find the migration tool in this repository named **centos2openvz.sh**
 
 ### Minimum Requirements:
 * Dual core processor
