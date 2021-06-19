@@ -3,12 +3,11 @@ This is easy, allmost everything is made for you, remember that you need allread
 You can find the migration tool in this repository named centos2openvz.sh
 
 ### Minimum Requirements:
-. Dual core processor
-. 2GB Ram
-. KVM virtual server (better dedicated)
-. 10GB on / partition in ext4
-. LVM in ext4 partition mounted on /vz
-
+* Dual core processor
+* 2GB Ram
+* KVM virtual server (better dedicated)
+* 10GB on / partition in ext4
+* LVM in ext4 partition mounted on /vz
 
 ### To install
 **wget https://raw.githubusercontent.com/taidos/hypervm-taidos/main/installer.sh; sh installer.sh --virtualization-type=openvz**
