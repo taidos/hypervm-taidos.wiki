@@ -1,5 +1,5 @@
 This is a simple task endid when all the files of every action you did are recorded on:
-**/usr/local/lxlabs/hypervm/log/**
+**/usr/local/lxlabs/hypervm/log/** and **/usr/local/lxlabs/ext/php/php-error.log**
 
 From there any action and the bug is recorded to the specific files inside.
 
